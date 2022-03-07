@@ -1,0 +1,1 @@
+The Dark Prognosticus pages are so elaborate, perhaps it needs even more documentation.
